@@ -65,6 +65,7 @@
       var vm = this;
       vm.$onInit = function(){
         if (window.appConfig.vid != '01NOVA_STFX:STFX' &&
+            window.appConfig.vid != '01NOVA_SMU:SMU'   &&
             window.appConfig.vid != '01NOVA_DAL:DAL'   &&
             window.appConfig.vid != '01NOVA_NSCAD:NSCAD' &&
             window.appConfig.vid != '01NOVA_MTA:MTA'){
